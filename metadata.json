@@ -1,0 +1,5 @@
+{
+  "name": "Military Dashboard ",
+  "description": "A high-performance marketing analytics dashboard visualizing Google Sheets data with integrated AI insights from Gemini. Includes Daily trends, Creative performance, and Source analytics.",
+  "requestFramePermissions": []
+}
